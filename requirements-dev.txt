@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8.0
+# matplotlib is optional and only used for plotting the frontier in notebooks.
+# matplotlib>=3.8

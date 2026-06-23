@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+# Optional: load real market data instead of the synthetic generator.
+#   python -m portopt.cli --csv prices.csv --prices
+# To fetch prices yourself with yfinance, uncomment the next line:
+# yfinance>=0.2.40
